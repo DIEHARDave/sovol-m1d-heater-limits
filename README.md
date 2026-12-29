@@ -22,7 +22,7 @@ The faults were created on an emulated M1D that runs Sovol's Klipper files. The 
 
 Normal heating and a three-head print in the emulator had no false stops.
 
-The fix is also installed on one real M1D. With its bed sensor unplugged and everything cold, Klipper stopped at startup with `MCU 'main_mcu' shutdown: ADC out of range` and named `heater_bed`. With the sensor plugged back in, it starts normally and all temperatures read correctly. **The other faults have not been tried on a real printer, and that printer has not finished a print with the fix yet.**
+The fix is also installed on one real M1D. With its bed sensor unplugged and everything cold, Klipper stopped at startup with `MCU 'main_mcu' shutdown: ADC out of range` and named `heater_bed`. With the sensor plugged back in, it starts normally and all temperatures read correctly. That printer has since finished a 65-minute print that used three heads, with no false stops. **The other faults have not been tried on a real printer.**
 
 ## Install
 
