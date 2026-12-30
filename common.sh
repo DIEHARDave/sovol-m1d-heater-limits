@@ -33,6 +33,14 @@ busy = s.pop("print_stats")["state"] in ("printing", "paused")
 sys.exit(busy or any(h.get("target", 0) > 0 for h in s.values()))' 2>/dev/null
 }
 
+# Klipper may still be starting, right after a boot or another installer
+wait_answer() {
+  for _ in $(seq "$READY_WAIT"); do
+    case "$(state)" in ready | shutdown | error) return ;; esac
+    sleep 1
+  done
+}
+
 # Wait until Klipper is ready and still ready 8 seconds later
 ready() {
   sleep 5

@@ -18,6 +18,7 @@ patch=$PWD/heater-limits.patch
 (cd "$new" && GIT_CEILING_DIRECTORIES=/ git apply "$patch") || stop "The patch did not apply. Nothing was changed."
 [ "$(sums "$new/klippy")" = "$FIXED" ] || stop "The patched files are not as expected. Nothing was changed."
 
+wait_answer
 idle || stop "The printer is busy, a heater is on, or Klipper is not answering. Nothing was changed."
 
 mkdir -p "$BACKUP/extras" && cp -p "$KLIPPY/mcu.py" "$BACKUP/" &&

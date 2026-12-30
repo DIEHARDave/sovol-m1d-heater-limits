@@ -38,6 +38,8 @@ The installer checks your files, saves Sovol's originals in `/home/sovol/printer
 
 A Sovol firmware update can overwrite the fix. Run `./install.sh` again after an update.
 
+With [HydraKit](https://github.com/DIEHARDave/hydrakit), turn on `sovol-m1d-heater-limits` in `PLUGINS` instead. HydraKit runs the installer, and runs it again after a firmware update. If a new firmware has different files, the installer stops and the fix is off: `logs/hydrakit.log` says so.
+
 ## Undo
 
 ```bash
