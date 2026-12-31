@@ -1,5 +1,7 @@
 # Sovol M1D heater limits fix
 
+> **More for your M1D:** this fix is one of the plugins in HydraKit. See the [other M1D add-ons and plugins](https://projects.die-hard.net/hydrakit).
+
 The Sovol M1D firmware turns off Klipper's temperature range check for the bed and all seven nozzles. If a temperature sensor fails, or a heater goes over its maximum temperature, the printer can keep running. This patch turns the check back on.
 
 This is not a Sovol product. It changes safety code in your printer's firmware, so use it at your own risk.
